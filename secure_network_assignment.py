@@ -234,6 +234,12 @@ def main() -> None:
     # Clear the terminal so each run starts with a clean display.
     os.system("cls" if os.name == "nt" else "clear")
 
+    print("Secure Network Configuration - Classical Encryption Tool")
+    print("Created for the Python Classical Encryption assignment.")
+    print("Repository: https://github.com/aryxan/SecureLab")
+    print("Branch: https://github.com/aryxan/SecureLab/tree/python-classical-encryption")
+    print()
+
     plaintext = INPUT_FILE.read_text(encoding="utf-8")
 
     # These are sample keys. Replace them if your instructor requires input keys.
